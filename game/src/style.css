@@ -1,0 +1,30 @@
+/* style.css — page background and canvas centring only.
+   The HUD lives on the canvas so screenshots show it exactly. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05071a;
+  min-height: 100%;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
+main {
+  text-align: center;
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 1280px;
+  max-width: 96vw;
+  height: auto;
+  background: #0b1030;
+}
+.hint {
+  color: #9aa3c7;
+  font-size: 14px;
+  margin: 10px 0 0;
+}
